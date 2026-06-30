@@ -17,16 +17,31 @@ A marketplace-style frontend for browsing and managing digital items with a poli
 - Focus: reusable UI, catalog browsing, and product-style presentation
 
 ### RMV Stainless Steel Fabrication
-A business website and system for a stainless fabrication service.
+A business website and backend system for a stainless fabrication service.
 
-- Tech: TypeScript, JavaScript, Node.js
-- Focus: real client/business presentation, service pages, and backend integration
+- Frontend: [rmv-web](https://github.com/sean-camara/rmv-web)
+- Backend: [rmv-server](https://github.com/sean-camara/rmv-server)
+- Tech: TypeScript, JavaScript, Node.js, React
+- Focus: real client/business presentation, service pages, API work, and backend integration
 
 ### MoneyFlow
 A backend project for personal finance tracking and account-style data workflows.
 
 - Tech: TypeScript, Node.js
 - Focus: API structure, financial records, and maintainable backend logic
+
+### ShelfLife
+A pantry tracker application with AI-assisted food and inventory workflows.
+
+- Repo: [ShelfLife](https://github.com/sean-camara/ShelfLife)
+- Tech: TypeScript, JavaScript
+- Focus: pantry tracking, AI-assisted features, and practical household workflows
+
+### Bro and Butter
+A food/business project originally built under another account and now copied into this profile.
+
+- Repo: [bro-and-butter](https://github.com/sean-camara/bro-and-butter)
+- Focus: product-style presentation and practical web app structure
 
 ## Tech Stack
 

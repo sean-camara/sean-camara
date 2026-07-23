@@ -1,61 +1,155 @@
-# Sean Camara
+# Hi, I'm Sean John Camara 👋
 
-Frontend and full-stack developer building practical web and app projects with React, TypeScript, Node.js, and .NET MAUI. I focus on clean interfaces, usable product flows, and code that can be understood, run, and improved.
+### Junior Frontend Developer building practical, polished digital products
+
+I build responsive web applications and useful product experiences with **React, TypeScript, JavaScript, and Node.js**.
+
+My work focuses on clean interfaces, intuitive user flows, maintainable code, and applications that solve real problems. I enjoy taking projects from an initial idea through design, development, integration, testing, and deployment.
+
+[View My Portfolio](https://seanjohncamara.vercel.app)
+
+---
 
 ## Featured Projects
 
-### AcademiaZen
-A productivity-focused academic app for organizing school work, focus sessions, and study workflows.
+### 🎓 AcademiaZen
 
-- Tech: React, TypeScript
-- Focus: PWA-style user experience, task workflows, and clean frontend structure
+A calm, privacy-focused academic productivity platform designed to help students organize schoolwork and improve their study routines.
 
-### Yugi's Archive
-A marketplace-style frontend for browsing and managing digital items with a polished React interface.
+**Key features**
 
-- Tech: React, TypeScript
-- Focus: reusable UI, catalog browsing, and product-style presentation
+* Academic task and deadline management
+* Focus sessions and study workflows
+* Flashcard-based reviewing
+* Installable Progressive Web App experience
+* Responsive interface for desktop and mobile
 
-### RMV Stainless Steel Fabrication
-A business website and backend system for a stainless fabrication service.
+**Built with:** React, TypeScript, PWA technologies
 
-- Frontend: [rmv-web](https://github.com/sean-camara/rmv-web)
-- Backend: [rmv-server](https://github.com/sean-camara/rmv-server)
-- Tech: TypeScript, JavaScript, Node.js, React
-- Focus: real client/business presentation, service pages, API work, and backend integration
+[View Repository](https://github.com/sean-camara/AcademiaZen) · [View Live App](https://academiazen.app)
 
-### MoneyFlow
-A backend project for personal finance tracking and account-style data workflows.
+---
 
-- Tech: TypeScript, Node.js
-- Focus: API structure, financial records, and maintainable backend logic
+### 🏗️ RMV Stainless Steel Fabrication
 
-### ShelfLife
-A pantry tracker application with AI-assisted food and inventory workflows.
+A full-stack business platform created for a stainless-steel fabrication service. It supports the company’s public presentation and its operational workflows.
 
-- Repo: [ShelfLife](https://github.com/sean-camara/ShelfLife)
-- Tech: TypeScript, JavaScript
-- Focus: pantry tracking, AI-assisted features, and practical household workflows
+**Key features**
 
-### Bro and Butter
-A food/business project originally built under another account and now copied into this profile.
+* Responsive service and project presentation
+* Appointment and consultation workflows
+* Role-based dashboards
+* Project, quotation, payment, and fabrication management
+* Frontend and backend integration
+* Real-time operational notifications
 
-- Repo: [bro-and-butter](https://github.com/sean-camara/bro-and-butter)
-- Focus: product-style presentation and practical web app structure
+**Built with:** React, TypeScript, Node.js, Express, MongoDB
 
-## Tech Stack
+[Frontend Repository](https://github.com/sean-camara/rmv-web) · [Backend Repository](https://github.com/sean-camara/rmv-server)
 
-React, TypeScript, JavaScript, Node.js, Express, HTML, CSS, Tailwind CSS, C#, .NET MAUI, SQLite, PHP
+---
 
-## What I Am Improving
+### 🥫 ShelfLife
 
-- Production-ready frontend polish
-- Full-stack application architecture
-- API design and backend organization
-- Documentation, testing, and deployment workflows
+An Android pantry-management application that helps households track ingredients, reduce food waste, and discover useful recipes.
 
-## Links
+**Key features**
 
-- Portfolio: add link
-- Resume: add link
-- Email: add email
+* Pantry and expiration-date tracking
+* Barcode and receipt scanning
+* Shopping-list management
+* AI-assisted recipe generation
+* AI kitchen assistant
+* Local data storage and account authentication
+
+**Built with:** Kotlin, Jetpack Compose, Room, Firebase, ML Kit, Cloudflare Workers
+
+[View Repository](https://github.com/sean-camara/ShelfLife)
+
+---
+
+### 💰 FlowMoney
+
+A personal-finance project built around clear financial records and maintainable account-management workflows.
+
+**Key areas**
+
+* Transaction and financial-record organization
+* Structured backend workflows
+* Maintainable API design
+* Practical personal-finance use cases
+
+**Built with:** TypeScript, Node.js
+
+---
+
+### 🎮 Yugi's Archive
+
+A polished marketplace-style React application for browsing, purchasing, and managing Minecraft skins.
+
+**Key features**
+
+* Product catalog and discovery
+* Social-style content feed
+* Shopping cart and checkout flow
+* Personal digital-item library
+* Reusable and responsive interface components
+
+**Built with:** React, TypeScript
+
+[View Repository](https://github.com/sean-camara/yugi_archive)
+
+---
+
+## Technologies
+
+### Frontend
+
+`React` `TypeScript` `JavaScript` `HTML` `CSS` `Tailwind CSS` `Responsive Design` `Progressive Web Apps`
+
+### Backend
+
+`Node.js` `Express` `REST APIs` `MongoDB` `Firebase` `SQLite` `Cloudflare Workers`
+
+### Mobile
+
+`Kotlin` `Jetpack Compose` `Android` `Room` `ML Kit`
+
+### Tools and Deployment
+
+`Git` `GitHub` `Vercel` `DigitalOcean` `Docker` `Postman` `Figma`
+
+---
+
+## What I Care About
+
+* Interfaces that are clean and easy to understand
+* Responsive experiences that work across devices
+* Product flows that feel natural to real users
+* Maintainable frontend and backend architecture
+* Accessibility, performance, testing, and documentation
+* Turning practical problems into working applications
+
+---
+
+## Currently Improving
+
+I am currently strengthening my skills in:
+
+* Production-ready frontend development
+* Full-stack application architecture
+* Automated testing and quality assurance
+* API security and backend organization
+* Performance optimization
+* Deployment and continuous integration
+* Open-source collaboration
+
+---
+
+## Let's Connect
+
+I am open to junior frontend, web development, and full-stack opportunities, as well as collaborations on practical software projects.
+
+🌐 [Portfolio](https://seanjohncamara.vercel.app)
+💼 [LinkedIn](https://www.linkedin.com/in/sean-john-camara-ab78a3321)
+📧 Add your professional email here

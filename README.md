@@ -13,6 +13,9 @@ My core technical stack includes **React**, **Next.js**, **TypeScript**, **JavaS
 ## Featured Work
 
 ### 1. Aghimuan Creatives
+
+[![Aghimuan Creatives Preview](./assets/aghimuan-creatives.webp)](https://www.aghimuancreatives.site/)
+
 A production website created for a photography and videography creative business, engineered with a responsive, mobile-first interface optimized for portfolio presentation and client inquiries.
 
 - **Key Aspects:** Responsive business website, photography and videography presentation, portfolio-focused experience, mobile-first interface, production deployment.
@@ -21,6 +24,9 @@ A production website created for a photography and videography creative business
 ---
 
 ### 2. Yhan's Catering Services
+
+[![Yhan's Catering Services Preview](./assets/yhans-catering.jpg)](https://www.yhanscatering.online/)
+
 A production website for an event catering business, delivering a clean, responsive browsing experience for service packages, culinary menus, and catering inquiries.
 
 - **Key Aspects:** Catering services presentation, menu and food tray showcases, event offerings, image gallery, business contact workflow, responsive design.
@@ -29,6 +35,9 @@ A production website for an event catering business, delivering a clean, respons
 ---
 
 ### 3. RMV Stainless Steel Fabrication & Construction Services
+
+[![RMV Stainless Steel Fabrication Preview](./assets/rmv-fabrication.webp)](https://www.rmvfabrication.app/)
+
 A full-stack business platform combining a public-facing corporate website with operational workflows for custom metal fabrication and project tracking.
 
 - **Key Aspects:** Service and project presentation, appointment and consultation workflows, role-based functionality, project management, quotation management, payment workflows, fabrication tracking, real-time notifications, and full frontend/backend integration.
@@ -38,6 +47,9 @@ A full-stack business platform combining a public-facing corporate website with 
 ---
 
 ### 4. AcademiaZen
+
+[![AcademiaZen Preview](./assets/academiazen.webp)](https://www.academiazen.app/)
+
 An academic productivity platform designed to help students manage coursework, meet assignment deadlines, and optimize study workflows across desktop and mobile devices.
 
 - **Key Aspects:** Task and deadline management, focus sessions, study workflows, flashcards, AI-assisted study support, Progressive Web App (PWA) architecture, responsive desktop and mobile experience.
@@ -47,6 +59,7 @@ An academic productivity platform designed to help students manage coursework, m
 ---
 
 ### 5. FlowMoney
+
 A personal finance application focused on structured financial records, secure account workflows, and maintainable application architecture.
 
 - **Key Aspects:** Transaction management, financial record organization, account workflows, authentication, backend validation, data integrity, REST API architecture, maintainable full-stack structure.
@@ -56,6 +69,9 @@ A personal finance application focused on structured financial records, secure a
 ---
 
 ### 6. Portfolio Website
+
+[![Portfolio Website Preview](./assets/portfolio.webp)](https://seanjohncamara.vercel.app/)
+
 A personal developer portfolio showcasing selected software applications, technical experience, and architectural case studies.
 
 - **Key Aspects:** Project case studies, technical experience presentation, responsive interface, developer branding, production deployment.
@@ -65,6 +81,7 @@ A personal developer portfolio showcasing selected software applications, techni
 ---
 
 ### 7. ShelfLife
+
 An Android pantry-management application designed to help households track grocery inventory, monitor expiration dates, and reduce food waste.
 
 *Note: Android project currently in development and not publicly released on Google Play.*

@@ -14,7 +14,9 @@ My core technical stack includes **React**, **Next.js**, **TypeScript**, **JavaS
 
 ### 1. Aghimuan Creatives
 
-[![Aghimuan Creatives Preview](./assets/aghimuan-creatives.webp)](https://www.aghimuancreatives.site/)
+<a href="https://www.aghimuancreatives.site/">
+  <img src="./assets/aghimuan-creatives.webp" alt="Aghimuan Creatives Preview" width="560" />
+</a>
 
 A production website created for a photography and videography creative business, engineered with a responsive, mobile-first interface optimized for portfolio presentation and client inquiries.
 
@@ -25,7 +27,9 @@ A production website created for a photography and videography creative business
 
 ### 2. Yhan's Catering Services
 
-[![Yhan's Catering Services Preview](./assets/yhans-catering.jpg)](https://www.yhanscatering.online/)
+<a href="https://www.yhanscatering.online/">
+  <img src="./assets/yhans-catering.jpg" alt="Yhan's Catering Services Preview" width="560" />
+</a>
 
 A production website for an event catering business, delivering a clean, responsive browsing experience for service packages, culinary menus, and catering inquiries.
 
@@ -36,7 +40,9 @@ A production website for an event catering business, delivering a clean, respons
 
 ### 3. RMV Stainless Steel Fabrication & Construction Services
 
-[![RMV Stainless Steel Fabrication Preview](./assets/rmv-fabrication.webp)](https://www.rmvfabrication.app/)
+<a href="https://www.rmvfabrication.app/">
+  <img src="./assets/rmv-fabrication.webp" alt="RMV Stainless Steel Fabrication Preview" width="560" />
+</a>
 
 A full-stack business platform combining a public-facing corporate website with operational workflows for custom metal fabrication and project tracking.
 
@@ -48,7 +54,9 @@ A full-stack business platform combining a public-facing corporate website with 
 
 ### 4. AcademiaZen
 
-[![AcademiaZen Preview](./assets/academiazen.webp)](https://www.academiazen.app/)
+<a href="https://www.academiazen.app/">
+  <img src="./assets/academiazen.webp" alt="AcademiaZen Preview" width="560" />
+</a>
 
 An academic productivity platform designed to help students manage coursework, meet assignment deadlines, and optimize study workflows across desktop and mobile devices.
 
@@ -70,7 +78,9 @@ A personal finance application focused on structured financial records, secure a
 
 ### 6. Portfolio Website
 
-[![Portfolio Website Preview](./assets/portfolio.webp)](https://seanjohncamara.vercel.app/)
+<a href="https://seanjohncamara.vercel.app/">
+  <img src="./assets/portfolio.webp" alt="Portfolio Website Preview" width="560" />
+</a>
 
 A personal developer portfolio showcasing selected software applications, technical experience, and architectural case studies.
 
@@ -81,6 +91,10 @@ A personal developer portfolio showcasing selected software applications, techni
 ---
 
 ### 7. ShelfLife
+
+<a href="https://github.com/sean-camara/ShelfLife">
+  <img src="./assets/shelflife.webp" alt="ShelfLife Android App Preview" width="460" />
+</a>
 
 An Android pantry-management application designed to help households track grocery inventory, monitor expiration dates, and reduce food waste.
 

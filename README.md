@@ -68,6 +68,10 @@ An academic productivity platform designed to help students manage coursework, m
 
 ### 5. FlowMoney
 
+<a href="https://www.flowmoneyap.me/">
+  <img src="./assets/flowmoney.webp" alt="FlowMoney Preview" width="460" />
+</a>
+
 A personal finance application focused on structured financial records, secure account workflows, and maintainable application architecture.
 
 - **Key Aspects:** Transaction management, financial record organization, account workflows, authentication, backend validation, data integrity, REST API architecture, maintainable full-stack structure.

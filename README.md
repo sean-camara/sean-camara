@@ -1,151 +1,65 @@
 # Sean John Camara
 
-### Full-Stack Web & Android Developer
+**Full-stack web and Android developer** · Quezon City, Philippines (UTC+8)
 
-I build modern web and Android applications across frontend development, backend APIs, databases, authentication and authorization, real-time functionality, automated testing, and deployment.
+I built Reserve Desk because I needed to check which homes were still available before calling a buyer back. I also build client websites and Android apps, including a pantry tracker that scans grocery receipts and tracks expiration dates.
 
-My core technical stack includes **React**, **Next.js**, **TypeScript**, **JavaScript**, **Node.js**, **PostgreSQL**, **MongoDB**, **Supabase**, and **Kotlin**. I also integrate AI-assisted development tools such as **ChatGPT** and **Codex** into my engineering workflow for research, prototyping, debugging, code review, documentation, and improving overall development efficiency.
+Available immediately for fully remote, non-voice roles in junior development, QA, CRM or data operations.
 
-[Portfolio](https://seanjohncamara.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sean-john-camara-ab78a3321)
+[**View my portfolio**](https://seanjohncamara.vercel.app/) · [Developer résumé](https://seanjohncamara.vercel.app/Sean_John_Camara_Resume.pdf) · [Data & QA résumé](https://seanjohncamara.vercel.app/Sean_John_Camara_Data_QA_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/sean-john-camara-ab78a3321/) · [Email me](mailto:camara.sean13@gmail.com)
 
----
+## Selected work
 
-## Featured Work
+### The Reserve & Reserve Desk
 
-### 1. Aghimuan Creatives
+[![Reserve Desk dashboard showing the lead list and follow-up controls](https://seanjohncamara.vercel.app/assets/reserve-desk/admin-leads.png)](https://seanjohncamara.vercel.app/work/reserve/)
 
-<a href="https://www.aghimuancreatives.site/">
-  <img src="./assets/aghimuan-creatives.webp" alt="Aghimuan Creatives Preview" width="560" />
-</a>
+I built a public property catalog and a private CRM for my sales work. I could check availability across **300+ inventory records**, compare payment terms, prepare a PDF estimate and schedule a follow-up without switching tools.
 
-A production website created for a photography and videography creative business, engineered with a responsive, mobile-first interface optimized for portfolio presentation and client inquiries.
+One database test sends the same fictional Meta lead twice. It checks that the CRM creates exactly **one lead and one notification**.
 
-- **Key Aspects:** Responsive business website, photography and videography presentation, portfolio-focused experience, mobile-first interface, production deployment.
-- **Links:** [Visit Website](https://www.aghimuancreatives.site/) · [Source Code](https://github.com/sean-camara/aghimuan-creatives)
+**React · TypeScript · Supabase** &nbsp; [Read the CRM case study →](https://seanjohncamara.vercel.app/work/reserve/)
 
----
+### Yhan’s Catering Services
 
-### 2. Yhan's Catering Services
+For this paid freelance project, I organized menus, packages and past events so customers could compare options before asking for a quote. I used component, browser and accessibility tests to check the site.
 
-<a href="https://www.yhanscatering.online/">
-  <img src="./assets/yhans-catering.jpg" alt="Yhan's Catering Services Preview" width="560" />
-</a>
+**React · TypeScript · Tailwind CSS** &nbsp; [Case study](https://seanjohncamara.vercel.app/work/yhans/) · [Live site](https://yhanscatering.online/)
 
-A production website for an event catering business, delivering a clean, responsive browsing experience for service packages, culinary menus, and catering inquiries.
+### ShelfLife
 
-- **Key Aspects:** Catering services presentation, menu and food tray showcases, event offerings, image gallery, business contact workflow, responsive design.
-- **Links:** [Visit Website](https://www.yhanscatering.online/)
+I built a native Android app that scans barcodes and receipts, stores groceries on the phone and reminds people when food is about to expire.
 
----
+**Kotlin · Jetpack Compose · Room** &nbsp; [Case study](https://seanjohncamara.vercel.app/work/shelflife/) · [Source code](https://github.com/potatsukki/ShelfLife)
 
-### 3. RMV Stainless Steel Fabrication & Construction Services
+## More projects
 
-<a href="https://www.rmvfabrication.app/">
-  <img src="./assets/rmv-fabrication.webp" alt="RMV Stainless Steel Fabrication Preview" width="560" />
-</a>
+| Case study | What I built | Links |
+| --- | --- | --- |
+| [Aghimuan Creatives](https://seanjohncamara.vercel.app/work/aghimuan/) | Photography and film portfolio with category filters, swipe galleries and video reels | [Live site](https://www.aghimuancreatives.site/) · [Code](https://github.com/sean-camara/aghimuan-creatives) |
+| [RMV Stainless Steel Fabrication](https://seanjohncamara.vercel.app/work/rmv/) | Role-based dashboard for appointments, payments and fabrication progress | [Frontend](https://github.com/potatsukki/rmv-web) · [API](https://github.com/potatsukki/rmv-server) |
+| [Viora](https://seanjohncamara.vercel.app/work/viora/) | Mobile fitness journal with a food diary, workout tracking and coaching | [Walkthrough](https://seanjohncamara.vercel.app/work/viora/) |
+| [AcademiaZen](https://seanjohncamara.vercel.app/work/academia/) | Study planner that brings deadlines, course materials and flashcards together | [Frontend](https://github.com/sean-camara/AcademiaZen) · [API](https://github.com/sean-camara/AcademiaZen_Backend) |
+| [FlowMoney](https://seanjohncamara.vercel.app/work/flowmoney/) | Dashboard for income, expenses and savings goals across personal and shared accounts | [Demo](https://money-flow-six.vercel.app/) · [API](https://github.com/sean-camara/MoneyFlow_Backend) |
+| [ApplyPH](https://seanjohncamara.vercel.app/work/applyph/) | Tool for Filipino job seekers to compare résumés with listings and track applications | [Code](https://github.com/potatsukki/ApplyPH) · In development |
 
-A full-stack business platform combining a public-facing corporate website with operational workflows for custom metal fabrication and project tracking.
+## Tools I use
 
-- **Key Aspects:** Service and project presentation, appointment and consultation workflows, role-based functionality, project management, quotation management, payment workflows, fabrication tracking, real-time notifications, and full frontend/backend integration.
-- **Technologies:** `React`, `TypeScript`, `Node.js`, `Express.js`, `MongoDB`, `Socket.IO`
-- **Links:** [Visit Website](https://www.rmvfabrication.app/) · [Frontend](https://github.com/sean-camara/rmv-web) · [Backend](https://github.com/sean-camara/rmv-server)
+- **Web and APIs** — React, Next.js, TypeScript, Node.js, Express, REST APIs
+- **Android** — Kotlin, Jetpack Compose, Room, ML Kit
+- **Data** — PostgreSQL, Supabase, MongoDB, Firebase
+- **Testing and delivery** — Vitest, Playwright, GitHub Actions, Vercel, Cloudflare
 
----
+## Experience and education
 
-### 4. AcademiaZen
+**Executive Property Specialist · The Reserve by Primehomes · 2026**  
+I reconciled conflicting inventory records, tracked buyer inquiries and prepared estimates. That work shaped Reserve Desk.
 
-<a href="https://www.academiazen.app/">
-  <img src="./assets/academiazen.webp" alt="AcademiaZen Preview" width="560" />
-</a>
+**Customer Service Representative · Concentrix · March–September 2024**  
+I helped Amazon sellers resolve account and product listing issues in Seller Central and documented each investigation.
 
-An academic productivity platform designed to help students manage coursework, meet assignment deadlines, and optimize study workflows across desktop and mobile devices.
+**BS Computer Science · STI College Fairview** — Undergraduate, third-year standing
 
-- **Key Aspects:** Task and deadline management, focus sessions, study workflows, flashcards, AI-assisted study support, Progressive Web App (PWA) architecture, responsive desktop and mobile experience.
-- **Technologies:** `React`, `TypeScript`, `PWA technologies`
-- **Links:** [Visit Website](https://www.academiazen.app/) · [Frontend](https://github.com/sean-camara/AcademiaZen) · [Backend](https://github.com/sean-camara/AcademiaZen_Backend)
+I completed the MongoDB Node.js Developer Path and Getting Started with MongoDB Atlas in July 2026. [View my SQL to MongoDB credential](https://www.credly.com/badges/8a547771-887a-448e-b7cc-dfc510898241/linked_in_profile)
 
----
-
-### 5. FlowMoney
-
-<a href="https://www.flowmoneyap.me/">
-  <img src="./assets/flowmoney.webp" alt="FlowMoney Preview" width="460" />
-</a>
-
-A personal finance application focused on structured financial records, secure account workflows, and maintainable application architecture.
-
-- **Key Aspects:** Transaction management, financial record organization, account workflows, authentication, backend validation, data integrity, REST API architecture, maintainable full-stack structure.
-- **Technologies:** `React`, `TypeScript`, `Node.js`, `Express.js`, `PostgreSQL`
-- **Links:** [Visit Website](https://www.flowmoneyap.me/)
-
----
-
-### 6. Portfolio Website
-
-<a href="https://seanjohncamara.vercel.app/">
-  <img src="./assets/portfolio.webp" alt="Portfolio Website Preview" width="560" />
-</a>
-
-A personal developer portfolio showcasing selected software applications, technical experience, and architectural case studies.
-
-- **Key Aspects:** Project case studies, technical experience presentation, responsive interface, developer branding, production deployment.
-- **Technologies:** `Next.js`, `React`, `TypeScript`, `Tailwind CSS`
-- **Links:** [Visit Portfolio](https://seanjohncamara.vercel.app/) · [Source Code](https://github.com/sean-camara/sean-camara-portfolio)
-
----
-
-### 7. ShelfLife
-
-<a href="https://github.com/sean-camara/ShelfLife">
-  <img src="./assets/shelflife.webp" alt="ShelfLife Android App Preview" width="460" />
-</a>
-
-An Android pantry-management application designed to help households track grocery inventory, monitor expiration dates, and reduce food waste.
-
-*Note: Android project currently in development and not publicly released on Google Play.*
-
-- **Key Aspects:** Pantry management, expiration-date tracking, barcode scanning, receipt scanning, shopping lists, AI-assisted recipe generation, AI kitchen assistant, offline local storage, secure authentication.
-- **Technologies:** `Kotlin`, `Jetpack Compose`, `Room`, `Firebase`, `ML Kit`, `Cloudflare Workers`
-- **Links:** [Source Code](https://github.com/sean-camara/ShelfLife)
-
----
-
-## Technical Stack
-
-- **Languages:** `TypeScript`, `JavaScript`, `Kotlin`, `HTML5`, `CSS3`
-- **Frameworks & Libraries:** `React`, `Next.js`, `Express.js`, `Tailwind CSS`, `Jetpack Compose`, `Socket.IO`
-- **Backend & APIs:** `Node.js`, `REST APIs`, `Authentication`, `Role-Based Access Control`, `Third-Party API Integration`, `PayMongo`
-- **Databases & Backend Platforms:** `PostgreSQL`, `Supabase`, `MongoDB`, `Firebase`, `Room`, `SQLite`
-- **Mobile Development:** `Kotlin`, `Jetpack Compose`, `Android Studio`, `Room`, `ML Kit`
-- **Testing:** `Vitest`, `Playwright`, `Automated Testing`
-- **DevOps & Deployment:** `Git`, `GitHub`, `GitHub Actions`, `CI/CD`, `Docker`, `Linux`, `Vercel`, `Cloudflare`, `DigitalOcean`
-- **AI-Assisted Development:** `ChatGPT`, `Codex`, `AI-Assisted Coding`, `Debugging`, `Code Review`, `Rapid Prototyping`
-
----
-
-## Engineering Focus
-
-- **Full-stack web application development** with clean separation of concerns and maintainable architecture.
-- **Responsive and accessible interfaces** delivering seamless experiences across mobile and desktop devices.
-- **REST API and third-party integrations** including payment processing and external services.
-- **Authentication and authorization** featuring role-based access control and token management.
-- **Database design and data validation** ensuring data integrity across relational and document databases.
-- **Real-time functionality** leveraging WebSockets and event-driven communication.
-- **Automated testing** using modern test runners to ensure code quality and prevent regressions.
-- **CI/CD and production deployment** utilizing automated pipelines and modern cloud platforms.
-- **AI-assisted software development** accelerating prototyping, debugging, and comprehensive documentation.
-- **Maintainable application architecture** structured for scalability and long-term readability.
-
----
-
-## Currently Exploring
-
-I am continuing to advance my expertise in full-stack architecture, application security, automated testing, system integration, workflow automation, and AI-assisted software development practices.
-
----
-
-## Connect
-
-I am open to opportunities in **Full-Stack Development**, **Frontend Development**, **Web Development**, and **Software Engineering**.
-
-[Portfolio](https://seanjohncamara.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sean-john-camara-ab78a3321)
+[Portfolio source](https://github.com/sean-camara/sean-camara-portfolio) · [More of my repositories](https://github.com/potatsukki)

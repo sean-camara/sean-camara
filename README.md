@@ -50,15 +50,13 @@ I built a native Android app that scans barcodes and receipts, stores groceries 
 - **Data** — PostgreSQL, Supabase, MongoDB, Firebase
 - **Testing and delivery** — Vitest, Playwright, GitHub Actions, Vercel, Cloudflare
 
-## Experience and education
+## Experience and credentials
 
 **Executive Property Specialist · The Reserve by Primehomes · 2026**  
 I reconciled conflicting inventory records, tracked buyer inquiries and prepared estimates. That work shaped Reserve Desk.
 
 **Customer Service Representative · Concentrix · March–September 2024**  
 I helped Amazon sellers resolve account and product listing issues in Seller Central and documented each investigation.
-
-**BS Computer Science · STI College Fairview** — Undergraduate, third-year standing
 
 I completed the MongoDB Node.js Developer Path and Getting Started with MongoDB Atlas in July 2026. [View my SQL to MongoDB credential](https://www.credly.com/badges/8a547771-887a-448e-b7cc-dfc510898241/linked_in_profile)
 
